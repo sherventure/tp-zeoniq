@@ -766,7 +766,7 @@ const DASHBOARD_DATA = {
     "day": {
       "scope": "day",
       "dateLabel": "Friday, 27 November 2026",
-      "source": "Zeoniq daily export · 27 Nov 2026 · refreshed 28 nov 2:21am",
+      "source": "Zeoniq daily export · 27 Nov 2026 · refreshed 28 nov 3:05am",
       "transactions": 0,
       "depositAdj": 0.0,
       "pax": 408,
@@ -854,7 +854,7 @@ const DASHBOARD_DATA = {
     "mtd": {
       "scope": "mtd",
       "dateLabel": "Nov 1–27",
-      "source": "Zeoniq month-to-date · Nov 1–27 · refreshed 28 nov 2:21am",
+      "source": "Zeoniq month-to-date · Nov 1–27 · refreshed 28 nov 3:05am",
       "transactions": 1822,
       "depositAdj": 0.0,
       "pax": 6735,
@@ -4682,11 +4682,11 @@ function renderMarketing(){
   let h = `<div style="border-left:4px solid var(--accent);background:rgba(127,127,127,.08);padding:12px 14px;border-radius:0 10px 10px 0;margin-bottom:16px"><b>核心发现：</b>${m.finding}</div>`;
   h += `<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>指标（月）</th>` + m.months.map(x=>`<th class="rt">${x}</th>`).join("") + `</tr></thead><tbody>`
     + row("IG 触及 Reach", m.igReach, wan)
-    + row("IG 互动 Interactions", m.igInteract, v=>(v/1000).toFixed(1)+"k")
-    + row("WhatsApp Leads", m.waLeadsMo, v=>v.toLocaleString())
     + row("私讯 DM 总数", m.dmTotal, v=>v.toLocaleString())
     + row("到店 pax", m.pax, v=>v.toLocaleString())
     + row("净销售 RM", m.netSales, v=>v.toLocaleString())
+    + row("IG 互动 Interactions", m.igInteract, v=>(v/1000).toFixed(1)+"k")
+    + row("WhatsApp Leads", m.waLeadsMo, v=>v.toLocaleString())
     + `</tbody></table></div>`;
   h += `<p class="hint-note" style="margin-top:12px">⚠ ${m.note}</p>`;
   h += `<h4 style="margin:20px 0 8px;font-size:15px">提升销售的 5 个杠杆</h4><ol style="margin:0;padding-left:20px;line-height:1.75">`
