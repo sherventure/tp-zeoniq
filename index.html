@@ -766,7 +766,7 @@ const DASHBOARD_DATA = {
     "day": {
       "scope": "day",
       "dateLabel": "Saturday, 28 November 2026",
-      "source": "Zeoniq daily export · 28 Nov 2026 · refreshed 29 nov 2:33am",
+      "source": "Zeoniq daily export · 28 Nov 2026 · refreshed 29 nov 4:30am",
       "transactions": 176,
       "depositAdj": 0.0,
       "pax": 582,
@@ -896,7 +896,7 @@ const DASHBOARD_DATA = {
     "mtd": {
       "scope": "mtd",
       "dateLabel": "Nov 1–28",
-      "source": "Zeoniq month-to-date · Nov 1–28 · refreshed 29 nov 2:33am",
+      "source": "Zeoniq month-to-date · Nov 1–28 · refreshed 29 nov 4:30am",
       "transactions": 2112,
       "depositAdj": 0.0,
       "pax": 7317,
@@ -4067,6 +4067,11 @@ const DASHBOARD_DATA = {
       9477,
       7317
     ],
+    "adsSales": [
+      0,
+      0,
+      475
+    ],
     "igReach": [
       1795200,
       681684,
@@ -4762,6 +4767,7 @@ function renderMarketing(){
     + row("私讯 DM 总数", m.dmTotal, v=>v.toLocaleString())
     + row("到店 pax", m.pax, v=>v.toLocaleString())
     + row("净销售 RM", m.netSales, v=>v.toLocaleString())
+    + (m.adsSales ? row("广告客户销售 ADS", m.adsSales, v=>v.toLocaleString()) : "")
     + row("IG 互动 Interactions", m.igInteract, v=>(v/1000).toFixed(1)+"k")
     + row("WhatsApp Leads", m.waLeadsMo, v=>v.toLocaleString())
     + `</tbody></table></div>`;
